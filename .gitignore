@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env*.local
+dist/
+build/
+.vercel/
+.system_generated/
+.gemini/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
